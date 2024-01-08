@@ -24,7 +24,7 @@ await this.actionService.updateAction(actionId, saveParams);
 - For example:
 ```
 @OnEvent('ExecuteTime')
-async ActionExecuteTime(structInfo: TimeDto) {
+async ActionExecuteTime(structInfo: TimeDto, actionId: number) {
 ```
 8. Inside the constructor, add this line: `this.eventEmitter.on("{ name of your action }.struct", (struct: { name of your DtoParameters }) => {`
 
