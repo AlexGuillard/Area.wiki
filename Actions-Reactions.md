@@ -8,16 +8,25 @@ If not, create a module and a service in the folder action.
 1. Create a **dto** folder in your action folder.
 2. In the **dto** folder, create a **class** containing the structure of the parameters needed for your action.
 3. In parameters of the constructor of your service, create at least a **EventEmitter2** variable and a **ActionService** variable.
-4. Put the logic of your action in the service file. The parameters **MUST BE** the structure of your dto.
-- For example: `async ActionExecuteTime(structInfo: TimeDto) {`
-5. If your action is completed and need to lauch the reaction, call the function executeReaction from the ActionService variable. It should contain the name of the action and the Dto structure.
-6. Add a decorator `@OnEvent()` with the name of your action inside. The decorator should be in front of the reaction function.
+4. Put the logic of your action in the service file. The parameters **MUST BE** the structure of your dto and the id of the action.
+- For example: `async ActionExecuteTime(structInfo: TimeDto, actionId: number)`
+5. If you have data to save for the logic of your action, please implement this code, this will update your variable you need to save:
+```
+const action = await this.actionService.getAction(actionId);
+let saveParams = action.saveParams as unknown as // your type of structure for save data;
+...
+// your logic of the action
+...
+await this.actionService.updateAction(actionId, saveParams);
+```
+6. If your action is completed and need to lauch the reaction, call the function executeReaction from the ActionService variable. It should contain the name of the action and the Dto structure.
+7. Add a decorator `@OnEvent()` with the name of your action inside. The decorator should be in front of the reaction function.
 - For example:
 ```
 @OnEvent('ExecuteTime')
 async ActionExecuteTime(structInfo: TimeDto) {
 ```
-7. Inside the constructor, add this line: `this.eventEmitter.on("{ name of your action }.struct", (struct: { name of your DtoParameters }) => {`
+8. Inside the constructor, add this line: `this.eventEmitter.on("{ name of your action }.struct", (struct: { name of your DtoParameters }) => {`
 
 - Inside this function, fill your dto stuct with random value, for example:
 ```
