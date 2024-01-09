@@ -15,7 +15,7 @@ Before you begin, make sure you have the following:
 
 ### 1. Create Service Components
 
-Navigate to the `src/services` folder in your NestJS project and create the following components for your new service:
+Navigate to the `src/services/your-service` folder in your NestJS project and create the following components for your new service:
 
 - **Controller:** Handles incoming requests and communicates with the service.
 - **Service:** Contains the business logic and interacts with external APIs or databases.
@@ -24,7 +24,7 @@ Navigate to the `src/services` folder in your NestJS project and create the foll
 
 ### 2. Import Service Module
 
-In the `src/services` folder, create a module file (e.g., `your-service.module.ts`) and import your service components.
+In the `src/services/your-service` folder, create a module file (e.g., `your-service.module.ts`) and import your service components.
 
 ```typescript
 // your-service.module.ts
