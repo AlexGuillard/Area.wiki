@@ -55,3 +55,22 @@ export class YourServiceDto {
   // Add more DTO properties using ApiProperty decorators
 }
 ```
+### 4. Create a Strategy
+
+In the `src/strategy` folder, create a strategy file (e.g., `your-service.strategy.ts`). This file should contain the strategy for your service, including the client ID and secret.
+
+```typescript
+// your-service.strategy.ts
+
+import { ReplaceWithStrategy } from 'replace-with-package'; // Replace with actual import
+
+export class YourServiceStrategy extends ReplaceWithStrategy {
+  constructor() {
+    super({
+    clientID: 'replace-with-your-client-id',
+    clientSecret: 'replace-with-your-client-secret',
+    // Add any additional strategy options
+    });
+  }
+}
+```
