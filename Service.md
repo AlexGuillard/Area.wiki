@@ -39,4 +39,17 @@ import { YourServiceService } from './your-service.service';
 })
 export class YourServiceModule {}
 
+### 3. Add DTO for the Service
 
+Create a DTO to capture the data sent by the API of your service. For example, a GitHub service DTO may look like this:
+
+```typescript
+// your-service.dto.ts
+
+import { ApiProperty } from "@nestjs/swagger";
+
+export class YourServiceDto {
+  @ApiProperty({ description: 'Replace with your DTO property' })
+  propertyName: string;
+  // Add more DTO properties using ApiProperty decorators
+}
