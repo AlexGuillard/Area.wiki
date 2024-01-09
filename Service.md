@@ -38,6 +38,7 @@ import { YourServiceService } from './your-service.service';
   providers: [YourServiceService],
 })
 export class YourServiceModule {}
+```
 
 ### 3. Add DTO for the Service
 
@@ -53,3 +54,4 @@ export class YourServiceDto {
   propertyName: string;
   // Add more DTO properties using ApiProperty decorators
 }
+```
