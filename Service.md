@@ -117,9 +117,9 @@ export class YourServiceOAuthGuard extends AuthGuard('your-service') {
 }
 ```
 
-### 6. Configure Module in Main Application
+### 6. Configure Module in Main Services
 
-Now, it's time to integrate your newly created service module into the main application module.
+Now, it's time to integrate your newly created service module into the main services module.
 
 1. Open the `services.module.ts` file in the root of your NestJS project.
 
@@ -138,11 +138,11 @@ Now, it's time to integrate your newly created service module into the main appl
    export class ServicesModule {}
 ```
 
-1. Ensure that the imports array includes your service module (YourServiceModule). This step enables NestJS to recognize and use the components from your service in the main application.
+1. Ensure that the imports array includes your service module (YourServiceModule). This step enables NestJS to recognize and use the components from your service in the main services.
 
-2. Save the changes to the app.module.ts file.
+2. Save the changes to the services.module.ts file.
 
-With these steps, your NestJS application is now configured to use the service you added. Remember to replace placeholder names with your actual service names and configurations.
+With these steps, your NestJS services is now configured to use the service you added. Remember to replace placeholder names with your actual service names and configurations.
 
 
 Feel free to adjust the instructions based on your specific service module and naming conventions.
