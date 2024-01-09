@@ -121,7 +121,7 @@ export class YourServiceOAuthGuard extends AuthGuard('your-service') {
 
 Now, it's time to integrate your newly created service module into the main application module.
 
-1. Open the `app.module.ts` file in the root of your NestJS project.
+1. Open the `services.module.ts` file in the root of your NestJS project.
 
 2. Import the module you created in Step 2 (`YourServiceModule` in this example).
 
