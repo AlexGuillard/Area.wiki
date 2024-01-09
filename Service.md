@@ -74,3 +74,54 @@ export class YourServiceStrategy extends ReplaceWithStrategy {
   }
 }
 ```
+
+### 5. Implement Guard
+
+In the `src/guards` folder, create a guard file (e.g., `your-service-oauth.guard.ts`). This guard handles the authentication process for your service.
+
+```typescript
+// your-service-oauth.guard.ts
+
+import { Injectable } from '@nestjs/common';
+import { ConfigService } from '@nestjs/config';
+import { AuthGuard } from '@nestjs/passport';
+
+@Injectable()
+export class YourServiceOAuthGuard extends AuthGuard('your-service') {
+  constructor(private configService: ConfigService) {
+    super({
+      // Customize guard options if needed
+    });
+  }
+}
+```
+
+### 6. Configure Module in Main Application
+
+Now, it's time to integrate your newly created service module into the main application module.
+
+1. Open the `app.module.ts` file in the root of your NestJS project.
+
+2. Import the module you created in Step 2 (`YourServiceModule` in this example).
+
+   ```typescript
+   // app.module.ts
+
+   import { Module } from '@nestjs/common';
+   import { YourServiceModule } from './services/your-service/your-service.module';
+
+   @Module({
+     imports: [YourServiceModule],
+     // Other module configurations
+   })
+   export class AppModule {}
+```
+
+1. Ensure that the imports array includes your service module (YourServiceModule). This step enables NestJS to recognize and use the components from your service in the main application.
+
+2. Save the changes to the app.module.ts file.
+
+With these steps, your NestJS application is now configured to use the service you added. Remember to replace placeholder names with your actual service names and configurations.
+
+
+Feel free to adjust the instructions based on your specific service module and naming conventions.
