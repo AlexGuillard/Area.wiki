@@ -126,7 +126,7 @@ Now, it's time to integrate your newly created service module into the main appl
 2. Import the module you created in Step 2 (`YourServiceModule` in this example).
 
    ```typescript
-   // app.module.ts
+   // services.module.ts
 
    import { Module } from '@nestjs/common';
    import { YourServiceModule } from './services/your-service/your-service.module';
@@ -135,7 +135,7 @@ Now, it's time to integrate your newly created service module into the main appl
      imports: [YourServiceModule],
      // Other module configurations
    })
-   export class AppModule {}
+   export class ServicesModule {}
 ```
 
 1. Ensure that the imports array includes your service module (YourServiceModule). This step enables NestJS to recognize and use the components from your service in the main application.
