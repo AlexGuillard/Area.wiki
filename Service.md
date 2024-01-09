@@ -1,0 +1,25 @@
+# Adding a Service in Your NestJS Application
+
+## Introduction
+
+When adding a new service to your NestJS application, it's essential to follow a structured approach. This guide outlines the necessary steps to create a service, including the creation of a controller, service, module, and any additional components specific to the service.
+
+## Prerequisites
+
+Before you begin, make sure you have the following:
+
+- Node.js installed on your machine.
+- A NestJS application set up.
+
+## Step-by-Step Guide
+
+### 1. Create Service Components
+
+Navigate to the `src/services` folder in your NestJS project and create the following components for your new service:
+
+- **Controller:** Handles incoming requests and communicates with the service.
+- **Service:** Contains the business logic and interacts with external APIs or databases.
+- **DTO (Data Transfer Object):** Captures the data sent by the API of the service.
+
+Example folder structure:
+
