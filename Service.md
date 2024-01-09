@@ -78,7 +78,7 @@ export class GithubDto {
 ```
 ### 4. Create a Strategy
 
-In the `src/strategy` folder, create a strategy file (e.g., `your-service.strategy.ts`). This file should contain the strategy for your service, including the client ID and secret.
+In the `src/strategy` folder, create a strategy file (e.g., `your-service.strategy.ts`). This file should contain the strategy for your service, including the client ID and secret and the scopes that you are going to need for the action / reaction like reading an email, acces to the user informations etc.
 
 ```typescript
 // your-service.strategy.ts
