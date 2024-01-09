@@ -21,5 +21,22 @@ Navigate to the `src/services` folder in your NestJS project and create the foll
 - **Service:** Contains the business logic and interacts with external APIs or databases.
 - **DTO (Data Transfer Object):** Captures the data sent by the API of the service.
 
-Example folder structure:
+
+### 2. Import Service Module
+
+In the `src/services` folder, create a module file (e.g., `your-service.module.ts`) and import your service components.
+
+```typescript
+// your-service.module.ts
+
+import { Module } from '@nestjs/common';
+import { YourServiceController } from './your-service.controller';
+import { YourServiceService } from './your-service.service';
+
+@Module({
+  controllers: [YourServiceController],
+  providers: [YourServiceService],
+})
+export class YourServiceModule {}
+
 
